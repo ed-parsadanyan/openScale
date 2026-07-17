@@ -130,6 +130,11 @@ public abstract class BluetoothCommunication {
      * @param scaleMeasurement the scale data that should be added to openScale
      */
     protected void addScaleMeasurement(ScaleMeasurement scaleMeasurement) {
+        if (scaleMeasurement != null) {
+            // Trigger the custom webhook to send measurement data
+            com.health.openscale.core.utils.WebhookSender.send(context, scaleMeasurement, driverName());
+        }
+
         if (callbackBtHandler != null) {
             callbackBtHandler.obtainMessage(
                     BT_STATUS.RETRIEVE_SCALE_DATA.ordinal(), scaleMeasurement).sendToTarget();

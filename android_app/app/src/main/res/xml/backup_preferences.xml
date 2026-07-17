@@ -15,4 +15,9 @@
         android:title="@string/label_auto_backup_schedule"
         app:useSimpleSummaryProvider="true"
         android:defaultValue="Monthly"/>
+	<EditTextPreference
+        android:key="webhook_url"
+        android:title="Webhook URL (JSON POST)"
+        android:summary="Enter URL to automatically send measurements"
+        android:inputType="textUri" />		
 </PreferenceScreen>
