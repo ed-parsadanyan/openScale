@@ -159,7 +159,10 @@ public class BluetoothOKOK extends BluetoothCommunication {
         b.setDeviceName("Chipsea-BLE");
         b.setManufacturerData(MANUFACTURER_DATA_ID_V11, null, null);
         filters.add(b.build());
-
+		
+        b.setDeviceName("CF661_E1");
+        filters.add(b.build());
+		
         central.scanForPeripheralsUsingFilters(filters);
     }
 

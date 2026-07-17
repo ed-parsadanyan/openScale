@@ -49,6 +49,9 @@ public class BluetoothFactory {
         if (name.equals("Mengii".toLowerCase(Locale.US))) {
             return new BluetoothDigooDGSO38H(context);
         }
+        if (name.startsWith("cf661")) {
+            return new BluetoothLefuCF661(context);
+        }
         if (name.equals("Electronic Scale".toLowerCase(Locale.US))) {
             return new BluetoothExcelvanCF36xBLE(context);
         }
