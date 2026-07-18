@@ -84,7 +84,7 @@ android {
             archivesBaseName = "openScale-"+defaultConfig.versionName
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
-            signingConfig signingConfigs.release
+            signingConfig signingConfigs.debug
         }
         oss {
             archivesBaseName = "openScale-"+defaultConfig.versionName
